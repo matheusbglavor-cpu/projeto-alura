@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Site de Aprendizado</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      background-color: #f0f8ff;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #0077cc;
+      color: white;
+      padding: 20px;
+    }
+    main {
+      padding: 30px;
+    }
+    img {
+      width: 250px;
+      border-radius: 10px;
+      margin: 15px 0;
+    }
+    button {
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background-color: #005fa3;
+    }
+    footer {
+      background-color: #0077cc;
+      color: white;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🌟 Meu Primeiro Projeto no GitHub 🌟</h1>
+  </header>
+
+  <main>
+    <h2>Aprendendo a Criar e Compartilhar!</h2>
+    <p>Este site foi feito para praticar o que aprendi sobre HTML e CSS. Aqui, mostro como qualquer pessoa pode criar um projeto e publicá-lo gratuitamente.</p>
+    <img src="https://via.placeholder.com/250x150?text=Meu+Projeto" alt="Imagem ilustrativa">
+    <br>
+    <button onclick="alert('Continue aprendendo e criando!')">Clique aqui</button>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por [Seu Nome]</p>
+  </footer>
+</body>
+</html>
